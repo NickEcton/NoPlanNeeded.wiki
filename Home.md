@@ -9,3 +9,10 @@ Welcome to the NoPlanNeeded wiki!
 + [Sample State](sample-state)
 + [Frontend Routes and Components](frontend-routes)
 + [Backend Routes](backend-routes)
++ [wireFrame]
+
+#### More info about us:
++ [Nick Ecton] (https://www.linkedin.com/in/nicholas-ecton-095423120/)
++ [Stephanie Hsu] 
++ [Clayton Christanson]
++ [Devin Flood] 
